@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual env
+venv/
+.env
+
+# macOS
+.DS_Store
+
+# Local runtime data
+data/local_user_prefs.json
+data/cache/
+
+# Streamlit secrets (local only)
+.streamlit/secrets.toml
